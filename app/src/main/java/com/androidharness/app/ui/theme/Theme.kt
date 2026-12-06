@@ -62,8 +62,6 @@ fun HarnessTheme(
     }
     val base = when {
         personal != null -> personal
-        dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S ->
-            if (dark) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
         else -> colorPalette.colorScheme(dark)
     }
     // AMOLED blacks out the surface roles but keeps the accent roles, so a
