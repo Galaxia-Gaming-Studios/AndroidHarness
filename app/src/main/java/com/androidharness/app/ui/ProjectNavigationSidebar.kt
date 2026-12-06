@@ -267,9 +267,9 @@ internal fun ProjectNavigationSidebar(
                     Button(onClick = onNewChat, enabled = projectCreationEnabled,
                         colors = if (glass) ButtonDefaults.buttonColors(containerColor = androidx.compose.ui.graphics.Color.Transparent,
                             contentColor = scheme.onPrimaryContainer) else ButtonDefaults.buttonColors(containerColor = scheme.primaryContainer,
-                            contentColor = scheme.onPrimaryContainer), shape = RoundedCornerShape(20.dp),
-                        modifier = Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 4.dp).heightIn(min = 56.dp)
-                            .then(if (glass) Modifier.harnessGlass(scheme.primaryContainer, RoundedCornerShape(20.dp)) else Modifier)) {
+                            contentColor = scheme.onPrimaryContainer), shape = RoundedCornerShape(12.dp),
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 4.dp).heightIn(min = 44.dp)
+                            .then(if (glass) Modifier.harnessGlass(scheme.primaryContainer, RoundedCornerShape(12.dp)) else Modifier)) {
                         Icon(Icons.Outlined.EditNote, null, Modifier.size(21.dp)); Spacer(Modifier.width(10.dp))
                         androidx.compose.animation.AnimatedContent(chatOnly, transitionSpec = {
                             (androidx.compose.animation.fadeIn(androidx.compose.animation.core.tween(180, 60)) +
