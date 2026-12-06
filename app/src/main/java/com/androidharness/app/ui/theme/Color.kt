@@ -7,10 +7,10 @@ import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 
 /**
- * Sky-blue Material 3 fallback palette used when a custom palette is not selected.
+ * Antigravity-inspired blue/neutral fallback palette.
  *
- * The light and dark ramps share the same neutral surfaces and accessible foreground
- * roles, so the app keeps a consistent identity across Chat, Code, settings and tools.
+ * Accent roles are reserved for actions and active state; neutral surfaces keep
+ * the workspace calm and readable across Chat, Code, settings and tools.
  */
 
 internal val LightColors = lightColorScheme(
@@ -85,12 +85,7 @@ internal val DarkColors = darkColorScheme(
     scrim = Color(0xFF000000),
 )
 
-/**
- * AMOLED surfaces: the dark scheme with every background role at (or near)
- * true black, where OLED pixels are fully off. Accent and content roles come
- * from the base scheme untouched, so this works over both the static palette
- * and a wallpaper-derived dynamic one.
- */
+/** AMOLED surfaces stay true black while accent and content roles remain unchanged. */
 internal fun ColorScheme.amoledSurfaces(): ColorScheme = copy(
     background = Color.Black,
     surface = Color.Black,
@@ -103,10 +98,6 @@ internal fun ColorScheme.amoledSurfaces(): ColorScheme = copy(
     outlineVariant = Color(0xFF2C2C31),
 )
 
-/**
- * Status hues remain independent of the selected palette so success and warning
- * states keep a stable meaning throughout the app.
- */
 class StatusColors(val success: Color, val warning: Color)
 
 internal val StatusLight = StatusColors(
