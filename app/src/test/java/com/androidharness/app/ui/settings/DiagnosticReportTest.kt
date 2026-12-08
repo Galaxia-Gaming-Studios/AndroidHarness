@@ -1,4 +1,4 @@
-package com.androidharness.app.ui.settings
+package com.galaxia.androidharness.app.ui.settings
 
 import org.junit.Assert.*
 import org.junit.Test

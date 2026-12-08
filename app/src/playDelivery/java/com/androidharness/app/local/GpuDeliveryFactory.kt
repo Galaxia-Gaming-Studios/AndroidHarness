@@ -1,4 +1,4 @@
-package com.androidharness.app.local
+package com.galaxia.androidharness.app.local
 
 import android.app.Activity
 import android.content.Context

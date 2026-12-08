@@ -1,4 +1,4 @@
-package com.androidharness.app.ui.settings
+package com.galaxia.androidharness.app.ui.settings
 
 import java.util.Locale
 import org.junit.Assert.assertEquals

@@ -1,6 +1,6 @@
-package com.androidharness.app.core
+package com.galaxia.androidharness.app.core
 
-import com.androidharness.app.agent.ThinkingTiming
+import com.galaxia.androidharness.app.agent.ThinkingTiming
 import org.junit.Assert.*
 import org.junit.Test
 

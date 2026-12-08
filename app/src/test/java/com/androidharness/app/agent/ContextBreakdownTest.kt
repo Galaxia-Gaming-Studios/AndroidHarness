@@ -1,11 +1,11 @@
-package com.androidharness.app.agent
+package com.galaxia.androidharness.app.agent
 
-import com.androidharness.app.agent.ContextBreakdown.HintKind
-import com.androidharness.app.agent.ContextBreakdown.Part
-import com.androidharness.app.core.ChatMessage
-import com.androidharness.app.core.Role
-import com.androidharness.app.core.ToolCallData
-import com.androidharness.app.llm.ToolSchema
+import com.galaxia.androidharness.app.agent.ContextBreakdown.HintKind
+import com.galaxia.androidharness.app.agent.ContextBreakdown.Part
+import com.galaxia.androidharness.app.core.ChatMessage
+import com.galaxia.androidharness.app.core.Role
+import com.galaxia.androidharness.app.core.ToolCallData
+import com.galaxia.androidharness.app.llm.ToolSchema
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.put
 import org.junit.Assert.assertEquals

@@ -1,6 +1,6 @@
-package com.androidharness.app.agent
+package com.galaxia.androidharness.app.agent
 
-import com.androidharness.app.llm.ToolSchema
+import com.galaxia.androidharness.app.llm.ToolSchema
 import kotlinx.serialization.json.*
 import org.junit.Assert.*
 import org.junit.Test

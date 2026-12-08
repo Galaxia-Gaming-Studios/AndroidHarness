@@ -1,14 +1,14 @@
-package com.androidharness.app.plugins
+package com.galaxia.androidharness.app.plugins
 
-import com.androidharness.app.config.ConfigCommandHook
-import com.androidharness.app.config.ConfigPlugin
-import com.androidharness.app.config.HarnessConfigLoader
-import com.androidharness.app.config.HookEvents
-import com.androidharness.app.config.PluginHooks
-import com.androidharness.app.skills.CommandTemplate
-import com.androidharness.app.skills.SkillParser
-import com.androidharness.app.skills.SkillStore
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.config.ConfigCommandHook
+import com.galaxia.androidharness.app.config.ConfigPlugin
+import com.galaxia.androidharness.app.config.HarnessConfigLoader
+import com.galaxia.androidharness.app.config.HookEvents
+import com.galaxia.androidharness.app.config.PluginHooks
+import com.galaxia.androidharness.app.skills.CommandTemplate
+import com.galaxia.androidharness.app.skills.SkillParser
+import com.galaxia.androidharness.app.skills.SkillStore
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.serialization.json.*
 import org.junit.Assert.*
 import org.junit.Rule
@@ -170,11 +170,11 @@ class PluginFidelityTest {
 
     @Test fun `a plugin agent tool list limits its tools`() {
         val listed = setOf("Read", "Grep", "mcp__github__create_issue")
-        assertTrue(com.androidharness.app.config.ConfigToolPolicy.listed(listed, "read_file"))
-        assertTrue(com.androidharness.app.config.ConfigToolPolicy.listed(listed, "grep"))
-        assertTrue(com.androidharness.app.config.ConfigToolPolicy.listed(listed, "mcp__kit_ab12_github__create_issue"))
-        assertFalse(com.androidharness.app.config.ConfigToolPolicy.listed(listed, "shell"))
-        assertFalse(com.androidharness.app.config.ConfigToolPolicy.listed(listed, "write_file"))
+        assertTrue(com.galaxia.androidharness.app.config.ConfigToolPolicy.listed(listed, "read_file"))
+        assertTrue(com.galaxia.androidharness.app.config.ConfigToolPolicy.listed(listed, "grep"))
+        assertTrue(com.galaxia.androidharness.app.config.ConfigToolPolicy.listed(listed, "mcp__kit_ab12_github__create_issue"))
+        assertFalse(com.galaxia.androidharness.app.config.ConfigToolPolicy.listed(listed, "shell"))
+        assertFalse(com.galaxia.androidharness.app.config.ConfigToolPolicy.listed(listed, "write_file"))
     }
 }
 

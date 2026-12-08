@@ -1,8 +1,8 @@
-package com.androidharness.app.data
+package com.galaxia.androidharness.app.data
 
-import com.androidharness.app.agent.ThinkingLevel
-import com.androidharness.app.llm.ProviderConfig
-import com.androidharness.app.llm.ProviderType
+import com.galaxia.androidharness.app.agent.ThinkingLevel
+import com.galaxia.androidharness.app.llm.ProviderConfig
+import com.galaxia.androidharness.app.llm.ProviderType
 import org.junit.Assert.*
 import org.junit.Test
 

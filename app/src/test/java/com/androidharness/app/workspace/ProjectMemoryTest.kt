@@ -1,6 +1,6 @@
-package com.androidharness.app.workspace
+package com.galaxia.androidharness.app.workspace
 
-import com.androidharness.app.agent.MemoryNotes
+import com.galaxia.androidharness.app.agent.MemoryNotes
 import org.junit.Assert.*
 import org.junit.Rule
 import org.junit.Test

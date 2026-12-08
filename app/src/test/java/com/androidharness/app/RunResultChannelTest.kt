@@ -1,4 +1,4 @@
-package com.androidharness.app
+package com.galaxia.androidharness.app
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals

@@ -1,10 +1,10 @@
-package com.androidharness.app.agent
+package com.galaxia.androidharness.app.agent
 
-import com.androidharness.app.core.ToolCallData
-import com.androidharness.app.tools.ToolResult
-import com.androidharness.app.tools.ToolContext
-import com.androidharness.app.tools.subagentControlTools
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.core.ToolCallData
+import com.galaxia.androidharness.app.tools.ToolResult
+import com.galaxia.androidharness.app.tools.ToolContext
+import com.galaxia.androidharness.app.tools.subagentControlTools
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.coroutines.*
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.first

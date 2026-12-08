@@ -1,4 +1,4 @@
-package com.androidharness.app.repomap
+package com.galaxia.androidharness.app.repomap
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

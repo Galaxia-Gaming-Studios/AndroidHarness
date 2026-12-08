@@ -1,8 +1,8 @@
-package com.androidharness.app.agent
+package com.galaxia.androidharness.app.agent
 
-import com.androidharness.app.data.AppSettings
-import com.androidharness.app.llm.ProviderConfig
-import com.androidharness.app.llm.ProviderType
+import com.galaxia.androidharness.app.data.AppSettings
+import com.galaxia.androidharness.app.llm.ProviderConfig
+import com.galaxia.androidharness.app.llm.ProviderType
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.*
 import org.junit.Test

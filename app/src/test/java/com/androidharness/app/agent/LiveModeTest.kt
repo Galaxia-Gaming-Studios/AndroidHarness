@@ -1,11 +1,11 @@
-package com.androidharness.app.agent
+package com.galaxia.androidharness.app.agent
 
-import com.androidharness.app.core.ChatMessage
-import com.androidharness.app.core.Role
-import com.androidharness.app.data.AppSettings
-import com.androidharness.app.data.LiveModeAccess
-import com.androidharness.app.data.LiveModeSettings
-import com.androidharness.app.data.SettingsBackupPolicy
+import com.galaxia.androidharness.app.core.ChatMessage
+import com.galaxia.androidharness.app.core.Role
+import com.galaxia.androidharness.app.data.AppSettings
+import com.galaxia.androidharness.app.data.LiveModeAccess
+import com.galaxia.androidharness.app.data.LiveModeSettings
+import com.galaxia.androidharness.app.data.SettingsBackupPolicy
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

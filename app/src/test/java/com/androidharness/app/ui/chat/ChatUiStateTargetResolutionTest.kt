@@ -1,8 +1,8 @@
-package com.androidharness.app.ui.chat
+package com.galaxia.androidharness.app.ui.chat
 
-import com.androidharness.app.agent.AgentMode
-import com.androidharness.app.llm.ProviderConfig
-import com.androidharness.app.llm.ProviderType
+import com.galaxia.androidharness.app.agent.AgentMode
+import com.galaxia.androidharness.app.llm.ProviderConfig
+import com.galaxia.androidharness.app.llm.ProviderType
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test

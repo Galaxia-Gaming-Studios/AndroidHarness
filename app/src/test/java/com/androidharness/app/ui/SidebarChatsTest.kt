@@ -1,8 +1,8 @@
-package com.androidharness.app.ui
+package com.galaxia.androidharness.app.ui
 
-import com.androidharness.app.agent.RunManager
-import com.androidharness.app.data.db.ProjectEntity
-import com.androidharness.app.data.db.SessionEntity
+import com.galaxia.androidharness.app.agent.RunManager
+import com.galaxia.androidharness.app.data.db.ProjectEntity
+import com.galaxia.androidharness.app.data.db.SessionEntity
 import org.junit.Assert.*
 import org.junit.Test
 

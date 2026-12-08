@@ -1,6 +1,6 @@
-package com.androidharness.app.data.env
+package com.galaxia.androidharness.app.data.env
 
-import com.androidharness.app.core.GenerationMetadata
+import com.galaxia.androidharness.app.core.GenerationMetadata
 import org.junit.Assert.*
 import org.junit.Test
 

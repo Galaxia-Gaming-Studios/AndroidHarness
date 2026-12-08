@@ -1,6 +1,6 @@
-package com.androidharness.app.ui.chat
+package com.galaxia.androidharness.app.ui.chat
 
-import com.androidharness.app.llm.*
+import com.galaxia.androidharness.app.llm.*
 import org.junit.Assert.*
 import org.junit.Test
 

@@ -1,7 +1,7 @@
-package com.androidharness.app.agent
+package com.galaxia.androidharness.app.agent
 
-import com.androidharness.app.data.decodeContextLimits
-import com.androidharness.app.data.encodeContextLimits
+import com.galaxia.androidharness.app.data.decodeContextLimits
+import com.galaxia.androidharness.app.data.encodeContextLimits
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

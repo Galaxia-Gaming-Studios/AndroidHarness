@@ -1,9 +1,9 @@
-package com.androidharness.app.llm
+package com.galaxia.androidharness.app.llm
 
-import com.androidharness.app.agent.StreamRetrier
-import com.androidharness.app.core.ChatMessage
-import com.androidharness.app.core.Role
-import com.androidharness.app.core.ToolCallData
+import com.galaxia.androidharness.app.agent.StreamRetrier
+import com.galaxia.androidharness.app.core.ChatMessage
+import com.galaxia.androidharness.app.core.Role
+import com.galaxia.androidharness.app.core.ToolCallData
 import kotlinx.coroutines.flow.toList
 import kotlinx.coroutines.flow.filter
 import kotlinx.coroutines.runBlocking

@@ -1,7 +1,7 @@
-package com.androidharness.app
+package com.galaxia.androidharness.app
 
-import com.androidharness.app.ui.settings.LiveUpdateVendor
-import com.androidharness.app.ui.settings.detectLiveUpdateVendor
+import com.galaxia.androidharness.app.ui.settings.LiveUpdateVendor
+import com.galaxia.androidharness.app.ui.settings.detectLiveUpdateVendor
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

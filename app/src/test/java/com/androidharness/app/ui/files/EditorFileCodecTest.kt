@@ -1,4 +1,4 @@
-package com.androidharness.app.ui.files
+package com.galaxia.androidharness.app.ui.files
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

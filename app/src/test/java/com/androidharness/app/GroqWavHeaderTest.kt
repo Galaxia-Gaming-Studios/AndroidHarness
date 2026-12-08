@@ -1,6 +1,6 @@
-package com.androidharness.app
+package com.galaxia.androidharness.app
 
-import com.androidharness.app.data.audio.GroqTtsClient
+import com.galaxia.androidharness.app.data.audio.GroqTtsClient
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
 import org.junit.Assert.assertArrayEquals

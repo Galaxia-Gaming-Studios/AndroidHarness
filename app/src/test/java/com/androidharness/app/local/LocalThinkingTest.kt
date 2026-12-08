@@ -1,6 +1,6 @@
-package com.androidharness.app.local
+package com.galaxia.androidharness.app.local
 
-import com.androidharness.app.llm.StreamEvent
+import com.galaxia.androidharness.app.llm.StreamEvent
 import kotlinx.serialization.json.*
 import org.junit.Assert.*
 import org.junit.Test

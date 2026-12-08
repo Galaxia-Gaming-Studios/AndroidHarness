@@ -1,9 +1,9 @@
-package com.androidharness.app.config
+package com.galaxia.androidharness.app.config
 
-import com.androidharness.app.agent.PermissionMode
-import com.androidharness.app.skills.SkillStore
-import com.androidharness.app.tools.*
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.agent.PermissionMode
+import com.galaxia.androidharness.app.skills.SkillStore
+import com.galaxia.androidharness.app.tools.*
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.*
 import org.junit.Assert.*

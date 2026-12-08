@@ -1,7 +1,7 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.core.ImageRef
-import com.androidharness.app.ui.chat.RemoteImageFetch
+import com.galaxia.androidharness.app.core.ImageRef
+import com.galaxia.androidharness.app.ui.chat.RemoteImageFetch
 import kotlinx.serialization.json.*
 import org.junit.Assert.*
 import org.junit.Test

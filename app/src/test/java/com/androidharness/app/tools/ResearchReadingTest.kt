@@ -1,7 +1,7 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.data.SearchDepth
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.data.SearchDepth
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.coroutines.*
 import kotlinx.serialization.json.*
 import okhttp3.*

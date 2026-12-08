@@ -1,12 +1,12 @@
-package com.androidharness.app.ui.learn
+package com.galaxia.androidharness.app.ui.learn
 
-import com.androidharness.app.data.FeatureAvailability
-import com.androidharness.app.ui.settings.AgentSettingsCatalog
-import com.androidharness.app.ui.settings.SettingsPage
-import com.androidharness.app.ui.settings.matchingSettingsEntries
-import com.androidharness.app.ui.settings.settingsDeepLink
-import com.androidharness.app.ui.settings.settingsHomePages
-import com.androidharness.app.ui.settings.settingsTestStrings
+import com.galaxia.androidharness.app.data.FeatureAvailability
+import com.galaxia.androidharness.app.ui.settings.AgentSettingsCatalog
+import com.galaxia.androidharness.app.ui.settings.SettingsPage
+import com.galaxia.androidharness.app.ui.settings.matchingSettingsEntries
+import com.galaxia.androidharness.app.ui.settings.settingsDeepLink
+import com.galaxia.androidharness.app.ui.settings.settingsHomePages
+import com.galaxia.androidharness.app.ui.settings.settingsTestStrings
 import java.io.File
 import java.net.URI
 import java.util.Locale

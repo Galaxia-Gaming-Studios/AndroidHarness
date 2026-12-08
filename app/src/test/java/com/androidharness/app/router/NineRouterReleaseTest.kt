@@ -1,4 +1,4 @@
-package com.androidharness.app.router
+package com.galaxia.androidharness.app.router
 
 import org.junit.Assert.*
 import org.junit.Test

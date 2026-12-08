@@ -1,11 +1,11 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.browser.BrowserController
-import com.androidharness.app.browser.BrowserConsoleLog
-import com.androidharness.app.browser.BrowserElement
-import com.androidharness.app.browser.BrowserState
-import com.androidharness.app.browser.ElementTarget
-import com.androidharness.app.browser.WorkspacePathHandler
+import com.galaxia.androidharness.app.browser.BrowserController
+import com.galaxia.androidharness.app.browser.BrowserConsoleLog
+import com.galaxia.androidharness.app.browser.BrowserElement
+import com.galaxia.androidharness.app.browser.BrowserState
+import com.galaxia.androidharness.app.browser.ElementTarget
+import com.galaxia.androidharness.app.browser.WorkspacePathHandler
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

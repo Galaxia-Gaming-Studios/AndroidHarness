@@ -1,10 +1,10 @@
-package com.androidharness.app.data
+package com.galaxia.androidharness.app.data
 
-import com.androidharness.app.agent.PermissionMode
-import com.androidharness.app.llm.HarnessProvider
-import com.androidharness.app.llm.ProviderConfig
-import com.androidharness.app.llm.ProviderType
-import com.androidharness.app.tools.mcp.McpServerConfig
+import com.galaxia.androidharness.app.agent.PermissionMode
+import com.galaxia.androidharness.app.llm.HarnessProvider
+import com.galaxia.androidharness.app.llm.ProviderConfig
+import com.galaxia.androidharness.app.llm.ProviderType
+import com.galaxia.androidharness.app.tools.mcp.McpServerConfig
 import kotlinx.serialization.json.Json
 import org.junit.Assert.*
 import org.junit.Test

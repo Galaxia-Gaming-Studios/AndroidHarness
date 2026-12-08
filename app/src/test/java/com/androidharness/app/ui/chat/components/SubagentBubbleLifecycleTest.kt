@@ -1,8 +1,8 @@
-package com.androidharness.app.ui.chat.components
+package com.galaxia.androidharness.app.ui.chat.components
 
-import com.androidharness.app.agent.SubagentRun
-import com.androidharness.app.agent.SubagentStatus
-import com.androidharness.app.core.ToolCallData
+import com.galaxia.androidharness.app.agent.SubagentRun
+import com.galaxia.androidharness.app.agent.SubagentStatus
+import com.galaxia.androidharness.app.core.ToolCallData
 import org.junit.Assert.*
 import org.junit.Test
 

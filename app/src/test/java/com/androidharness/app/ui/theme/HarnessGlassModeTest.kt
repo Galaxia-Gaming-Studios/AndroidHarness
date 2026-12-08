@@ -1,6 +1,6 @@
-package com.androidharness.app.ui.theme
+package com.galaxia.androidharness.app.ui.theme
 
-import com.androidharness.app.data.AppSettings
+import com.galaxia.androidharness.app.data.AppSettings
 import kotlinx.serialization.json.Json
 import org.junit.Assert.*
 import org.junit.Test

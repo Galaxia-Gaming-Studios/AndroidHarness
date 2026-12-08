@@ -1,7 +1,7 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.artifacts.ArtifactSandbox
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.artifacts.ArtifactSandbox
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonObject

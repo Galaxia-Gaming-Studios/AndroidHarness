@@ -1,4 +1,4 @@
-package com.androidharness.app.llm
+package com.galaxia.androidharness.app.llm
 
 import java.net.InetAddress
 import java.net.ServerSocket

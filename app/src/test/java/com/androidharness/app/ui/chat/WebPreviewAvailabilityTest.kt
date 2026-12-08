@@ -1,9 +1,9 @@
-package com.androidharness.app.ui.chat
+package com.galaxia.androidharness.app.ui.chat
 
-import com.androidharness.app.core.ChatMessage
-import com.androidharness.app.core.Role
-import com.androidharness.app.workspace.FileFs
-import com.androidharness.app.workspace.WorkspaceFs
+import com.galaxia.androidharness.app.core.ChatMessage
+import com.galaxia.androidharness.app.core.Role
+import com.galaxia.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.workspace.WorkspaceFs
 import java.io.File
 import java.util.concurrent.atomic.AtomicInteger
 import kotlinx.coroutines.*

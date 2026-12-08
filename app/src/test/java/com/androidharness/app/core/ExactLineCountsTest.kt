@@ -1,4 +1,4 @@
-package com.androidharness.app.core
+package com.galaxia.androidharness.app.core
 
 import kotlin.random.Random
 import org.junit.Assert.assertEquals

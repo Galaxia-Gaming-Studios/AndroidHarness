@@ -1,4 +1,4 @@
-package com.androidharness.app.llm
+package com.galaxia.androidharness.app.llm
 
 import okhttp3.*
 import okhttp3.HttpUrl.Companion.toHttpUrl

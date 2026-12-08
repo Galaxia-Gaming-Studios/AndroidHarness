@@ -1,6 +1,6 @@
-package com.androidharness.app.ui.settings
+package com.galaxia.androidharness.app.ui.settings
 
-import com.androidharness.app.R
+import com.galaxia.androidharness.app.R
 import java.io.File
 import javax.xml.parsers.DocumentBuilderFactory
 

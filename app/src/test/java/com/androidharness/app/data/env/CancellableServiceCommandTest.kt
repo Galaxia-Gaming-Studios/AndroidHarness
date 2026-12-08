@@ -1,6 +1,6 @@
-package com.androidharness.app.data.env
+package com.galaxia.androidharness.app.data.env
 
-import com.androidharness.app.IHarnessService
+import com.galaxia.androidharness.app.IHarnessService
 import java.lang.reflect.Proxy
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.CountDownLatch

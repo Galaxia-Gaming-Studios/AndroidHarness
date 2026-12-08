@@ -1,8 +1,8 @@
-package com.androidharness.app.github
+package com.galaxia.androidharness.app.github
 
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.Json
-import com.androidharness.app.automation.AutomationTask
+import com.galaxia.androidharness.app.automation.AutomationTask
 import org.junit.Assert.*
 import org.junit.Rule
 import org.junit.Test

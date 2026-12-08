@@ -1,11 +1,11 @@
-package com.androidharness.app.ui.chat
+package com.galaxia.androidharness.app.ui.chat
 
-import com.androidharness.app.data.AppSettings
-import com.androidharness.app.data.SteeringMode
-import com.androidharness.app.ui.settings.SettingsPage
-import com.androidharness.app.ui.settings.settingsDeepLink
-import com.androidharness.app.ui.settings.settingsDeepLinkAnchor
-import com.androidharness.app.ui.settings.settingsTarget
+import com.galaxia.androidharness.app.data.AppSettings
+import com.galaxia.androidharness.app.data.SteeringMode
+import com.galaxia.androidharness.app.ui.settings.SettingsPage
+import com.galaxia.androidharness.app.ui.settings.settingsDeepLink
+import com.galaxia.androidharness.app.ui.settings.settingsDeepLinkAnchor
+import com.galaxia.androidharness.app.ui.settings.settingsTarget
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertNull

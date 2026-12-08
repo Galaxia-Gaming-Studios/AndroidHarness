@@ -1,9 +1,9 @@
-package com.androidharness.app.ui.chat
+package com.galaxia.androidharness.app.ui.chat
 
-import com.androidharness.app.data.ModelShortcut
-import com.androidharness.app.llm.ProviderConfig
-import com.androidharness.app.llm.ProviderType
-import com.androidharness.app.ui.chat.components.retryModelChoices
+import com.galaxia.androidharness.app.data.ModelShortcut
+import com.galaxia.androidharness.app.llm.ProviderConfig
+import com.galaxia.androidharness.app.llm.ProviderType
+import com.galaxia.androidharness.app.ui.chat.components.retryModelChoices
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

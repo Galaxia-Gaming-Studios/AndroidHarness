@@ -1,7 +1,7 @@
-package com.androidharness.app.chatgpt
+package com.galaxia.androidharness.app.chatgpt
 
-import com.androidharness.app.agent.ThinkingLevel
-import com.androidharness.app.llm.ModelEntry
+import com.galaxia.androidharness.app.agent.ThinkingLevel
+import com.galaxia.androidharness.app.llm.ModelEntry
 import org.junit.Assert.*
 import org.junit.Test
 

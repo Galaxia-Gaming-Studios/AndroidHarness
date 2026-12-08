@@ -1,8 +1,8 @@
-package com.androidharness.app.data.env
+package com.galaxia.androidharness.app.data.env
 
-import com.androidharness.app.data.env.PhoneCommandRisk.CONTROL
-import com.androidharness.app.data.env.PhoneCommandRisk.DESTRUCTIVE
-import com.androidharness.app.data.env.PhoneCommandRisk.READ
+import com.galaxia.androidharness.app.data.env.PhoneCommandRisk.CONTROL
+import com.galaxia.androidharness.app.data.env.PhoneCommandRisk.DESTRUCTIVE
+import com.galaxia.androidharness.app.data.env.PhoneCommandRisk.READ
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

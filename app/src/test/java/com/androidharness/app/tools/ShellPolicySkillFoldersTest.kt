@@ -1,4 +1,4 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull

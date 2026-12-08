@@ -1,4 +1,4 @@
-package com.androidharness.app.local;
+package com.galaxia.androidharness.app.local;
 
 import java.io.ByteArrayOutputStream;
 import java.nio.charset.StandardCharsets;

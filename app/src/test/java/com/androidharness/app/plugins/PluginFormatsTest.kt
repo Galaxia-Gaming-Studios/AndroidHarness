@@ -1,4 +1,4 @@
-package com.androidharness.app.plugins
+package com.galaxia.androidharness.app.plugins
 
 import org.junit.Assert.*
 import org.junit.Rule

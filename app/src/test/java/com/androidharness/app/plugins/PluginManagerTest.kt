@@ -1,7 +1,7 @@
-package com.androidharness.app.plugins
+package com.galaxia.androidharness.app.plugins
 
-import com.androidharness.app.config.*
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.config.*
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.serialization.json.*
 import org.apache.commons.compress.archivers.tar.TarArchiveEntry
 import org.apache.commons.compress.archivers.tar.TarArchiveOutputStream

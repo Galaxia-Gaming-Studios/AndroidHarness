@@ -1,15 +1,15 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.core.ChatMessage
-import com.androidharness.app.core.Role
-import com.androidharness.app.core.ToolCallData
-import com.androidharness.app.github.PullRequestBranch
-import com.androidharness.app.github.PullRequestFile
-import com.androidharness.app.github.PullRequestInfo
-import com.androidharness.app.github.PullRequestPlan
-import com.androidharness.app.github.PullRequestPublisher
-import com.androidharness.app.workspace.FileFs
-import com.androidharness.app.workspace.WorkspaceFs
+import com.galaxia.androidharness.app.core.ChatMessage
+import com.galaxia.androidharness.app.core.Role
+import com.galaxia.androidharness.app.core.ToolCallData
+import com.galaxia.androidharness.app.github.PullRequestBranch
+import com.galaxia.androidharness.app.github.PullRequestFile
+import com.galaxia.androidharness.app.github.PullRequestInfo
+import com.galaxia.androidharness.app.github.PullRequestPlan
+import com.galaxia.androidharness.app.github.PullRequestPublisher
+import com.galaxia.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.workspace.WorkspaceFs
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonObject

@@ -1,4 +1,4 @@
-package com.androidharness.app.llm
+package com.galaxia.androidharness.app.llm
 
 import kotlinx.serialization.json.Json
 import okhttp3.OkHttpClient

@@ -1,7 +1,7 @@
-package com.androidharness.app.ui.files
+package com.galaxia.androidharness.app.ui.files
 
-import com.androidharness.app.workspace.FileFs
-import com.androidharness.app.workspace.FsNode
+import com.galaxia.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.workspace.FsNode
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.*
 import org.junit.Test

@@ -1,7 +1,7 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.workspace.FileFs
-import com.androidharness.app.workspace.FsNode
+import com.galaxia.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.workspace.FsNode
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonObject

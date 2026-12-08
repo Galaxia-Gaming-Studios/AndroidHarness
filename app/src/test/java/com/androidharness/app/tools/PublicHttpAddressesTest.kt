@@ -1,4 +1,4 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
 import java.net.InetAddress
 import org.junit.Assert.assertFalse

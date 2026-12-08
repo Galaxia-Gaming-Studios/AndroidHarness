@@ -1,10 +1,10 @@
-package com.androidharness.app.agent
+package com.galaxia.androidharness.app.agent
 
-import com.androidharness.app.core.ChatMessage
-import com.androidharness.app.core.Role
-import com.androidharness.app.core.ToolCallData
-import com.androidharness.app.data.env.PackageInstallPhase
-import com.androidharness.app.data.env.PackageInstallStatus
+import com.galaxia.androidharness.app.core.ChatMessage
+import com.galaxia.androidharness.app.core.Role
+import com.galaxia.androidharness.app.core.ToolCallData
+import com.galaxia.androidharness.app.data.env.PackageInstallPhase
+import com.galaxia.androidharness.app.data.env.PackageInstallStatus
 import org.junit.Assert.*
 import org.junit.Test
 

@@ -1,4 +1,4 @@
-package com.androidharness.app.data.env
+package com.galaxia.androidharness.app.data.env
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

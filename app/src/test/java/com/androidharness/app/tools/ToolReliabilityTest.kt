@@ -1,8 +1,8 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.agent.TodoItem
-import com.androidharness.app.agent.TodoStore
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.agent.TodoItem
+import com.galaxia.androidharness.app.agent.TodoStore
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.*
 import org.junit.Assert.*
@@ -162,7 +162,7 @@ class ToolReliabilityTest {
             val message = failure(tool, args("path" to "", "content" to "oops"))
             assertTrue(message, message.contains("path must not be empty"))
         }
-        val workspace = com.androidharness.app.workspace.UnboundedFileFs(tmp.root)
+        val workspace = com.galaxia.androidharness.app.workspace.UnboundedFileFs(tmp.root)
         val result = FileInfoTool().execute(args("path" to "/dev/null"), ToolContext(workspace, sandboxOff = true))
         assertTrue(result.output, result.output.contains("type: special"))
     }

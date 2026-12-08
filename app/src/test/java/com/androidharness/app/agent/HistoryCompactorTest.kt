@@ -1,7 +1,7 @@
-package com.androidharness.app.agent
+package com.galaxia.androidharness.app.agent
 
-import com.androidharness.app.core.*
-import com.androidharness.app.llm.*
+import com.galaxia.androidharness.app.core.*
+import com.galaxia.androidharness.app.llm.*
 import kotlinx.coroutines.*
 import kotlinx.coroutines.flow.*
 import org.junit.Assert.*

@@ -1,4 +1,4 @@
-package com.androidharness.app.telegram
+package com.galaxia.androidharness.app.telegram
 
 import java.net.InetAddress
 import java.net.ServerSocket

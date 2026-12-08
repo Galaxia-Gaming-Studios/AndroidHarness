@@ -1,4 +1,4 @@
-package com.androidharness.app.local
+package com.galaxia.androidharness.app.local
 
 import kotlinx.coroutines.CancellationException
 import kotlinx.serialization.json.*

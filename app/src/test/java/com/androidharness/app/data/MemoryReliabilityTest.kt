@@ -1,6 +1,6 @@
-package com.androidharness.app.data
+package com.galaxia.androidharness.app.data
 
-import com.androidharness.app.data.db.MemoryEntity
+import com.galaxia.androidharness.app.data.db.MemoryEntity
 import org.junit.Assert.*
 import org.junit.Test
 
@@ -98,14 +98,14 @@ class MemoryReliabilityTest {
     }
 
     @Test fun receiptDistinguishesSuccessfulUpdatesFromFailedOrUnchangedWrites() {
-        val calls = com.androidharness.app.core.ChatMessage(com.androidharness.app.core.Role.ASSISTANT,
-            toolCalls = listOf(com.androidharness.app.core.ToolCallData("memory", "remember", "{}")))
-        fun result(action: String, failed: Boolean = false) = com.androidharness.app.core.ChatMessage(com.androidharness.app.core.Role.TOOL,
+        val calls = com.galaxia.androidharness.app.core.ChatMessage(com.galaxia.androidharness.app.core.Role.ASSISTANT,
+            toolCalls = listOf(com.galaxia.androidharness.app.core.ToolCallData("memory", "remember", "{}")))
+        fun result(action: String, failed: Boolean = false) = com.galaxia.androidharness.app.core.ChatMessage(com.galaxia.androidharness.app.core.Role.TOOL,
             "[memory_id:a]\n[memory_action:$action]", toolCallId = "memory", toolName = "remember", isError = failed)
-        assertEquals("updated", com.androidharness.app.core.ChatActivityPresentation.memoryAction(listOf(calls, result("updated"))))
-        assertEquals("unchanged", com.androidharness.app.core.ChatActivityPresentation.memoryAction(listOf(calls, result("unchanged"))))
-        assertFalse(com.androidharness.app.core.ChatActivityPresentation.savedMemory(listOf(calls, result("updated", true))))
-        assertEquals("saved", com.androidharness.app.core.ChatActivityPresentation.memoryAction(listOf(calls, result("saved"))))
+        assertEquals("updated", com.galaxia.androidharness.app.core.ChatActivityPresentation.memoryAction(listOf(calls, result("updated"))))
+        assertEquals("unchanged", com.galaxia.androidharness.app.core.ChatActivityPresentation.memoryAction(listOf(calls, result("unchanged"))))
+        assertFalse(com.galaxia.androidharness.app.core.ChatActivityPresentation.savedMemory(listOf(calls, result("updated", true))))
+        assertEquals("saved", com.galaxia.androidharness.app.core.ChatActivityPresentation.memoryAction(listOf(calls, result("saved"))))
     }
 
 }

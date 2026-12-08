@@ -1,15 +1,15 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.agent.PermissionMode
-import com.androidharness.app.data.AgentSettingsAccess
-import com.androidharness.app.data.AppSettings
-import com.androidharness.app.data.CustomSettingsItem
-import com.androidharness.app.data.CustomSettingsSection
-import com.androidharness.app.data.CustomSettingsSections
-import com.androidharness.app.ui.chat.components.SectionsDiff
-import com.androidharness.app.ui.chat.components.sectionsDiff
-import com.androidharness.app.ui.settings.AgentSettingsCatalog
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.agent.PermissionMode
+import com.galaxia.androidharness.app.data.AgentSettingsAccess
+import com.galaxia.androidharness.app.data.AppSettings
+import com.galaxia.androidharness.app.data.CustomSettingsItem
+import com.galaxia.androidharness.app.data.CustomSettingsSection
+import com.galaxia.androidharness.app.data.CustomSettingsSections
+import com.galaxia.androidharness.app.ui.chat.components.SectionsDiff
+import com.galaxia.androidharness.app.ui.chat.components.sectionsDiff
+import com.galaxia.androidharness.app.ui.settings.AgentSettingsCatalog
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject

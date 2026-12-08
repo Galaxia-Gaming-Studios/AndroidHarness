@@ -1,8 +1,8 @@
-package com.androidharness.app.agent
+package com.galaxia.androidharness.app.agent
 
-import com.androidharness.app.core.ChatMessage
-import com.androidharness.app.core.ImageData
-import com.androidharness.app.core.Role
+import com.galaxia.androidharness.app.core.ChatMessage
+import com.galaxia.androidharness.app.core.ImageData
+import com.galaxia.androidharness.app.core.Role
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.*
 import org.junit.Test

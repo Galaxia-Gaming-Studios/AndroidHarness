@@ -1,7 +1,7 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.core.ResearchReceipt
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.core.ResearchReceipt
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withTimeout
 import kotlinx.serialization.json.*

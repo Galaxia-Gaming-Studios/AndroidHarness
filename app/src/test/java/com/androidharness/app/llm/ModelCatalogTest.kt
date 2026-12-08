@@ -1,8 +1,8 @@
-package com.androidharness.app.llm
+package com.galaxia.androidharness.app.llm
 
-import com.androidharness.app.agent.CustomReasoning
-import com.androidharness.app.agent.ThinkingLevel
-import com.androidharness.app.agent.ThinkingSpecs
+import com.galaxia.androidharness.app.agent.CustomReasoning
+import com.galaxia.androidharness.app.agent.ThinkingLevel
+import com.galaxia.androidharness.app.agent.ThinkingSpecs
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.*
 import okhttp3.MediaType.Companion.toMediaType

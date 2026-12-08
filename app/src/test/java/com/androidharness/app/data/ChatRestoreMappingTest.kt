@@ -1,7 +1,7 @@
-package com.androidharness.app.data
+package com.galaxia.androidharness.app.data
 
-import com.androidharness.app.workspace.ChatWorkspaceGrant
-import com.androidharness.app.workspace.ChatWorkspaceSelection
+import com.galaxia.androidharness.app.workspace.ChatWorkspaceGrant
+import com.galaxia.androidharness.app.workspace.ChatWorkspaceSelection
 import org.junit.Assert.*
 import org.junit.Test
 

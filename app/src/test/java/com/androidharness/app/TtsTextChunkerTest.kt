@@ -1,6 +1,6 @@
-package com.androidharness.app
+package com.galaxia.androidharness.app
 
-import com.androidharness.app.data.audio.TtsTextChunker
+import com.galaxia.androidharness.app.data.audio.TtsTextChunker
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

@@ -1,7 +1,7 @@
-package com.androidharness.app
+package com.galaxia.androidharness.app
 
-import com.androidharness.app.data.env.RootStatus
-import com.androidharness.app.ui.settings.rootChipEnabled
+import com.galaxia.androidharness.app.data.env.RootStatus
+import com.galaxia.androidharness.app.ui.settings.rootChipEnabled
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test

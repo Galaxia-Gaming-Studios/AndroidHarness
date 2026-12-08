@@ -1,6 +1,6 @@
-package com.androidharness.app.data.env
+package com.galaxia.androidharness.app.data.env
 
-import com.androidharness.app.tools.ToolFailure
+import com.galaxia.androidharness.app.tools.ToolFailure
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -13,7 +13,7 @@ import org.junit.Test
 import java.io.File
 
 class StorageGateTest {
-    private val pkg = "com.androidharness.app"
+    private val pkg = "com.galaxia.androidharness.app"
     private var granted = false
     private var clock = 0L
 

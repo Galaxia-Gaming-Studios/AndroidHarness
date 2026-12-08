@@ -1,4 +1,4 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking

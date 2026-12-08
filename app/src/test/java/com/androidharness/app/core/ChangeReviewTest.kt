@@ -1,4 +1,4 @@
-package com.androidharness.app.core
+package com.galaxia.androidharness.app.core
 
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

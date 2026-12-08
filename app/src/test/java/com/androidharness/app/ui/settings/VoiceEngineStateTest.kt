@@ -1,6 +1,6 @@
-package com.androidharness.app.ui.settings
+package com.galaxia.androidharness.app.ui.settings
 
-import com.androidharness.app.data.audio.VoicePresets
+import com.galaxia.androidharness.app.data.audio.VoicePresets
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

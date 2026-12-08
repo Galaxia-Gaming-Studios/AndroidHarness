@@ -1,8 +1,8 @@
-package com.androidharness.app.ui.chat
+package com.galaxia.androidharness.app.ui.chat
 
-import com.androidharness.app.core.ChatMessage
-import com.androidharness.app.core.ImageRef
-import com.androidharness.app.core.Role
+import com.galaxia.androidharness.app.core.ChatMessage
+import com.galaxia.androidharness.app.core.ImageRef
+import com.galaxia.androidharness.app.core.Role
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

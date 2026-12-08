@@ -1,7 +1,7 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.workspace.FsNode
-import com.androidharness.app.workspace.WorkspaceFs
+import com.galaxia.androidharness.app.workspace.FsNode
+import com.galaxia.androidharness.app.workspace.WorkspaceFs
 import kotlinx.serialization.json.JsonObject
 import org.junit.Assert.assertEquals
 import org.junit.Test

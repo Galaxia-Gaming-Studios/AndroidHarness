@@ -1,4 +1,4 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
 import okhttp3.MediaType.Companion.toMediaTypeOrNull
 import org.junit.Assert.assertFalse

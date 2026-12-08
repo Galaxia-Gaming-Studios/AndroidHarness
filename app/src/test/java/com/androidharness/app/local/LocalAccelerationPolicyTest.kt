@@ -1,4 +1,4 @@
-package com.androidharness.app.local
+package com.galaxia.androidharness.app.local
 
 import kotlinx.serialization.json.Json
 import org.junit.Assert.*

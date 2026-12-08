@@ -1,4 +1,4 @@
-package com.androidharness.app.data
+package com.galaxia.androidharness.app.data
 
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals

@@ -1,7 +1,7 @@
-package com.androidharness.app.agent
+package com.galaxia.androidharness.app.agent
 
-import com.androidharness.app.core.*
-import com.androidharness.app.tools.ImageInspectionDelivery
+import com.galaxia.androidharness.app.core.*
+import com.galaxia.androidharness.app.tools.ImageInspectionDelivery
 import kotlinx.serialization.json.*
 import org.junit.Assert.*
 import org.junit.Test

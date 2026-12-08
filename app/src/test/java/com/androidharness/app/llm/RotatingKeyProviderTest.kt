@@ -1,6 +1,6 @@
-package com.androidharness.app.llm
+package com.galaxia.androidharness.app.llm
 
-import com.androidharness.app.core.ChatMessage
+import com.galaxia.androidharness.app.core.ChatMessage
 import kotlinx.coroutines.*
 import kotlinx.coroutines.flow.*
 import org.junit.Assert.*

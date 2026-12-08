@@ -1,12 +1,12 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.agent.PermissionMode
-import com.androidharness.app.data.AgentSettingsAccess
-import com.androidharness.app.data.AppSettings
-import com.androidharness.app.data.CustomThemePalette
-import com.androidharness.app.ui.settings.AgentSettingsCatalog
-import com.androidharness.app.ui.settings.SettingKind
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.agent.PermissionMode
+import com.galaxia.androidharness.app.data.AgentSettingsAccess
+import com.galaxia.androidharness.app.data.AppSettings
+import com.galaxia.androidharness.app.data.CustomThemePalette
+import com.galaxia.androidharness.app.ui.settings.AgentSettingsCatalog
+import com.galaxia.androidharness.app.ui.settings.SettingKind
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject

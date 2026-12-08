@@ -1,4 +1,4 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
 import org.junit.Assert.*
 import org.junit.Test

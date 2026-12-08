@@ -1,4 +1,4 @@
-package com.androidharness.app.local
+package com.galaxia.androidharness.app.local
 
 import org.junit.Assert.*
 import org.junit.Test

@@ -1,4 +1,4 @@
-package com.androidharness.app.data.update
+package com.galaxia.androidharness.app.data.update
 
 import org.junit.Assert.*
 import org.junit.Test

@@ -1,10 +1,10 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.data.env.AndroidSdkInstaller
-import com.androidharness.app.data.env.AndroidSdkRepository
-import com.androidharness.app.data.env.PackageInstallPhase
-import com.androidharness.app.data.env.PackageInstallStatus
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.data.env.AndroidSdkInstaller
+import com.galaxia.androidharness.app.data.env.AndroidSdkRepository
+import com.galaxia.androidharness.app.data.env.PackageInstallPhase
+import com.galaxia.androidharness.app.data.env.PackageInstallStatus
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive

@@ -1,4 +1,4 @@
-package com.androidharness.app.ui.theme
+package com.galaxia.androidharness.app.ui.theme
 
 import androidx.compose.ui.graphics.Color
 import org.junit.Assert.assertEquals

@@ -1,4 +1,4 @@
-package com.androidharness.app.telegram
+package com.galaxia.androidharness.app.telegram
 
 import kotlinx.coroutines.*
 import kotlinx.coroutines.channels.Channel

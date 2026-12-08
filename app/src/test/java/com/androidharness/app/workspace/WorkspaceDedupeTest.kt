@@ -1,6 +1,6 @@
-package com.androidharness.app.workspace
+package com.galaxia.androidharness.app.workspace
 
-import com.androidharness.app.data.db.ProjectEntity
+import com.galaxia.androidharness.app.data.db.ProjectEntity
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertNull

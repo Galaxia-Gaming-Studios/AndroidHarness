@@ -1,6 +1,6 @@
-package com.androidharness.app.ui.projects
+package com.galaxia.androidharness.app.ui.projects
 
-import com.androidharness.app.github.GitCommandResult
+import com.galaxia.androidharness.app.github.GitCommandResult
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.*
 import org.junit.Test

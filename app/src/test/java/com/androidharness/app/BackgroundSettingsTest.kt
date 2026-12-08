@@ -1,7 +1,7 @@
-package com.androidharness.app
+package com.galaxia.androidharness.app
 
-import com.androidharness.app.data.AppSettings
-import com.androidharness.app.data.SettingsBackupPolicy
+import com.galaxia.androidharness.app.data.AppSettings
+import com.galaxia.androidharness.app.data.SettingsBackupPolicy
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import org.junit.Assert.*

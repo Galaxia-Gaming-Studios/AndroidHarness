@@ -1,8 +1,8 @@
-package com.androidharness.app.ui.files
+package com.galaxia.androidharness.app.ui.files
 
-import com.androidharness.app.workspace.ChatWorkspaceBinding
-import com.androidharness.app.workspace.ChatWorkspaceFs
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.workspace.ChatWorkspaceBinding
+import com.galaxia.androidharness.app.workspace.ChatWorkspaceFs
+import com.galaxia.androidharness.app.workspace.FileFs
 import java.io.File
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.*

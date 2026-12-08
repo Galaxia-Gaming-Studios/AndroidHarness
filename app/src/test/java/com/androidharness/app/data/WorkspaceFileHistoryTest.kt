@@ -1,7 +1,7 @@
-package com.androidharness.app.data
+package com.galaxia.androidharness.app.data
 
-import com.androidharness.app.workspace.FileFs
-import com.androidharness.app.workspace.UnboundedFileFs
+import com.galaxia.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.workspace.UnboundedFileFs
 import java.io.File
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.*

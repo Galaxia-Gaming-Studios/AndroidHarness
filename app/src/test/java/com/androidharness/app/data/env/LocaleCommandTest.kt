@@ -1,4 +1,4 @@
-package com.androidharness.app.data.env
+package com.galaxia.androidharness.app.data.env
 
 import org.junit.Assert.*
 import org.junit.Rule

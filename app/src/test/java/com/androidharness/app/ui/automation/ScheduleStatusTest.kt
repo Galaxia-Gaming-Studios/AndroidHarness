@@ -1,6 +1,6 @@
-package com.androidharness.app.ui.automation
+package com.galaxia.androidharness.app.ui.automation
 
-import com.androidharness.app.automation.*
+import com.galaxia.androidharness.app.automation.*
 import org.junit.Assert.*
 import org.junit.Test
 

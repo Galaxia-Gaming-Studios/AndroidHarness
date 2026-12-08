@@ -1,4 +1,4 @@
-package com.androidharness.app.github
+package com.galaxia.androidharness.app.github
 
 import java.net.ServerSocket
 import kotlin.concurrent.thread

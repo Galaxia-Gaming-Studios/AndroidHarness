@@ -1,6 +1,6 @@
-package com.androidharness.app.caveman
+package com.galaxia.androidharness.app.caveman
 
-import com.androidharness.app.skills.SkillParser
+import com.galaxia.androidharness.app.skills.SkillParser
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

@@ -1,7 +1,7 @@
-package com.androidharness.app.agent
+package com.galaxia.androidharness.app.agent
 
-import com.androidharness.app.data.CodeFilePolicy
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.data.CodeFilePolicy
+import com.galaxia.androidharness.app.workspace.FileFs
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.*
 import org.junit.Test

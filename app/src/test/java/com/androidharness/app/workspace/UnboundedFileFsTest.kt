@@ -1,6 +1,6 @@
-package com.androidharness.app.workspace
+package com.galaxia.androidharness.app.workspace
 
-import com.androidharness.app.tools.ToolFailure
+import com.galaxia.androidharness.app.tools.ToolFailure
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertThrows

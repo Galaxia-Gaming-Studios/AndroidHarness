@@ -1,6 +1,6 @@
-package com.androidharness.app.tools
+package com.galaxia.androidharness.app.tools
 
-import com.androidharness.app.core.*
+import com.galaxia.androidharness.app.core.*
 import kotlinx.serialization.json.*
 import org.junit.Assert.*
 import org.junit.Test

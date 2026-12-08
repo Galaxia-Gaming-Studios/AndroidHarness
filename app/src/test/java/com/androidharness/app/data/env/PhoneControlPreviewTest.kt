@@ -1,7 +1,7 @@
-package com.androidharness.app.data.env
+package com.galaxia.androidharness.app.data.env
 
-import com.androidharness.app.agent.GrantPolicy
-import com.androidharness.app.agent.PHONE_CONTROL_KEY
+import com.galaxia.androidharness.app.agent.GrantPolicy
+import com.galaxia.androidharness.app.agent.PHONE_CONTROL_KEY
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test

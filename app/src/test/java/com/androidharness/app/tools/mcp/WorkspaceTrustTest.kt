@@ -1,9 +1,9 @@
-package com.androidharness.app.tools.mcp
+package com.galaxia.androidharness.app.tools.mcp
 
-import com.androidharness.app.config.ConfigCommandHook
-import com.androidharness.app.config.ConfigLanguageServer
-import com.androidharness.app.config.ConfigPlugin
-import com.androidharness.app.config.HarnessConfig
+import com.galaxia.androidharness.app.config.ConfigCommandHook
+import com.galaxia.androidharness.app.config.ConfigLanguageServer
+import com.galaxia.androidharness.app.config.ConfigPlugin
+import com.galaxia.androidharness.app.config.HarnessConfig
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue

@@ -1,9 +1,9 @@
-package com.androidharness.app.workspace
+package com.galaxia.androidharness.app.workspace
 
-import com.androidharness.app.data.CheckpointStore
-import com.androidharness.app.data.db.CheckpointEntity
-import com.androidharness.app.data.db.HarnessDao
-import com.androidharness.app.tools.*
+import com.galaxia.androidharness.app.data.CheckpointStore
+import com.galaxia.androidharness.app.data.db.CheckpointEntity
+import com.galaxia.androidharness.app.data.db.HarnessDao
+import com.galaxia.androidharness.app.tools.*
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.*
 import org.junit.Assert.*
@@ -40,17 +40,17 @@ class ChatWorkspacesTest {
 
     @Test fun `chat backup and tool metadata retain workspace identity while old data stays readable`() {
         val selection = ChatWorkspaceSelection("a", listOf(ChatWorkspaceGrant("a", true), ChatWorkspaceGrant("b")))
-        val session = com.androidharness.app.data.BackupSession("chat", "Projects", 1, 2, projectId = "a",
+        val session = com.galaxia.androidharness.app.data.BackupSession("chat", "Projects", 1, 2, projectId = "a",
             workspaceSelectionJson = ChatWorkspaceSelection.encode(selection))
-        val file = com.androidharness.app.data.ChatBackupFile(sessions = listOf(session))
-        val restored = com.androidharness.app.data.ChatBackupCodec.decode(com.androidharness.app.data.ChatBackupCodec.encode(file))
+        val file = com.galaxia.androidharness.app.data.ChatBackupFile(sessions = listOf(session))
+        val restored = com.galaxia.androidharness.app.data.ChatBackupCodec.decode(com.galaxia.androidharness.app.data.ChatBackupCodec.encode(file))
         assertEquals(selection, ChatWorkspaceSelection.decode(restored.sessions.single().workspaceSelectionJson!!))
-        val call = com.androidharness.app.core.ToolCallData("id", "read_file", "{}", workspaceId = "b", workspaceName = "Beta")
-        val encoded = Json.encodeToString(com.androidharness.app.core.ToolCallData.serializer(), call)
-        val decoded = Json.decodeFromString(com.androidharness.app.core.ToolCallData.serializer(), encoded)
+        val call = com.galaxia.androidharness.app.core.ToolCallData("id", "read_file", "{}", workspaceId = "b", workspaceName = "Beta")
+        val encoded = Json.encodeToString(com.galaxia.androidharness.app.core.ToolCallData.serializer(), call)
+        val decoded = Json.decodeFromString(com.galaxia.androidharness.app.core.ToolCallData.serializer(), encoded)
         assertEquals(call, decoded)
-        assertTrue(com.androidharness.app.agent.toolPresentation(decoded).title.startsWith("Beta ·"))
-        assertNull(Json.decodeFromString(com.androidharness.app.core.ToolCallData.serializer(), """{"id":"old","name":"read_file","argumentsJson":"{}"}""").workspaceId)
+        assertTrue(com.galaxia.androidharness.app.agent.toolPresentation(decoded).title.startsWith("Beta ·"))
+        assertNull(Json.decodeFromString(com.galaxia.androidharness.app.core.ToolCallData.serializer(), """{"id":"old","name":"read_file","argumentsJson":"{}"}""").workspaceId)
     }
 
     @Test fun `same named files stay separate and normal paths use the primary`() {

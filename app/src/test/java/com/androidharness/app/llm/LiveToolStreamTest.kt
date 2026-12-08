@@ -1,4 +1,4 @@
-package com.androidharness.app.llm
+package com.galaxia.androidharness.app.llm
 
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.toList

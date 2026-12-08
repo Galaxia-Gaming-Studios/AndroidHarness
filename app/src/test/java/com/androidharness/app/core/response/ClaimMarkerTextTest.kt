@@ -1,4 +1,4 @@
-package com.androidharness.app.core.response
+package com.galaxia.androidharness.app.core.response
 
 import org.junit.Assert.assertEquals
 import org.junit.Test

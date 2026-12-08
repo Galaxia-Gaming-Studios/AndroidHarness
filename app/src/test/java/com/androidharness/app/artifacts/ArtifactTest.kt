@@ -1,8 +1,8 @@
-package com.androidharness.app.artifacts
+package com.galaxia.androidharness.app.artifacts
 
-import com.androidharness.app.data.*
-import com.androidharness.app.tools.*
-import com.androidharness.app.workspace.FileFs
+import com.galaxia.androidharness.app.data.*
+import com.galaxia.androidharness.app.tools.*
+import com.galaxia.androidharness.app.workspace.FileFs
 import java.util.UUID
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.*

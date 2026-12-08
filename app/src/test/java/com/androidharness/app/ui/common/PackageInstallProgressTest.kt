@@ -1,6 +1,6 @@
-package com.androidharness.app.ui.common
+package com.galaxia.androidharness.app.ui.common
 
-import com.androidharness.app.data.env.EnvState
+import com.galaxia.androidharness.app.data.env.EnvState
 import org.junit.Assert.*
 import org.junit.Test
 

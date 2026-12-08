@@ -1,6 +1,6 @@
-package com.androidharness.app.data
+package com.galaxia.androidharness.app.data
 
-import com.androidharness.app.data.db.MemoryEntity
+import com.galaxia.androidharness.app.data.db.MemoryEntity
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
